@@ -2,7 +2,7 @@
 // internet. Lo genera preparar_catalogo.py (no editarlo a mano), con la lista de
 // archivos y una VERSION que cambia cuando cambia cualquier archivo; así la tablet baja
 // la versión nueva sola la próxima vez que abra la app con internet.
-var VERSION = '5ab3b9b369';
+var VERSION = '4b305337dc';
 var ARCHIVOS = [
   "./",
   "index.html",
@@ -90,6 +90,9 @@ var ARCHIVOS = [
   "productos/sal-39/sofa1-sm.webp",
   "productos/sal-39/sofa1.webp",
   "productos/sal-39/sofa3.webp",
+  "productos/sal-40/sofa_abierto_lado.webp",
+  "productos/sal-40/sofa_frente-sm.webp",
+  "productos/sal-40/sofa_frente.webp",
   "productos/tv-01/mueble1-sm.webp",
   "productos/tv-01/mueble1.webp",
   "productos/tv-01/mueble2.webp",

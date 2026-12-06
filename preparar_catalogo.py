@@ -48,7 +48,7 @@ WEB_CATALOGOS = {
 # Piezas de la web que no aparecen en los PDF de la tablet (revisado página por página
 # el 2026-10-06), y la sección de la tablet donde van.
 PIEZAS = {
-    "salas": ["SAL-36", "SAL-37", "SAL-38", "SAL-39"],
+    "salas": ["SAL-36", "SAL-37", "SAL-38", "SAL-39", "SAL-40"],
     "comedores": ["COM-25"],
     "alcobas": [],
     "aux-salas": ["TV-01", "TV-04", "TV-05", "MC-01", "MC-08", "MC-09", "MC-10", "MC-11"],

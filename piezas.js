@@ -62,6 +62,21 @@ window.PIEZAS_NUEVAS = {
         "#cfbead",
         "#dbcebf"
       ]
+    },
+    {
+      "code": "SAL-40",
+      "name": "Sofá Cama Laurel",
+      "photos": [
+        "productos/sal-40/sofa_frente",
+        "productos/sal-40/sofa_abierto_lado"
+      ],
+      "bg": [
+        "#e4d0be",
+        "#e9d5c3",
+        "#e8d4c1",
+        "#e4d0be",
+        "#e9d6c5"
+      ]
     }
   ],
   "comedores": [
